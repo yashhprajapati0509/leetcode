@@ -11,6 +11,7 @@
 | [0002-add-two-numbers](https://github.com/yashhprajapati0509/leetcode/tree/master/0002-add-two-numbers) |
 | [0412-fizz-buzz](https://github.com/yashhprajapati0509/leetcode/tree/master/0412-fizz-buzz) |
 | [0877-stone-game](https://github.com/yashhprajapati0509/leetcode/tree/master/0877-stone-game) |
+| [2235-add-two-integers](https://github.com/yashhprajapati0509/leetcode/tree/master/2235-add-two-integers) |
 ## Recursion
 |  |
 | ------- |
