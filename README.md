@@ -9,6 +9,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/yashhprajapati0509/leetcode/tree/master/0002-add-two-numbers) |
+| [0007-reverse-integer](https://github.com/yashhprajapati0509/leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/yashhprajapati0509/leetcode/tree/master/0009-palindrome-number) |
 | [0412-fizz-buzz](https://github.com/yashhprajapati0509/leetcode/tree/master/0412-fizz-buzz) |
 | [0877-stone-game](https://github.com/yashhprajapati0509/leetcode/tree/master/0877-stone-game) |
