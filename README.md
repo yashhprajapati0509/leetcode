@@ -14,6 +14,7 @@
 | [0412-fizz-buzz](https://github.com/yashhprajapati0509/leetcode/tree/master/0412-fizz-buzz) |
 | [0877-stone-game](https://github.com/yashhprajapati0509/leetcode/tree/master/0877-stone-game) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/yashhprajapati0509/leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/yashhprajapati0509/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/yashhprajapati0509/leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/yashhprajapati0509/leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [2235-add-two-integers](https://github.com/yashhprajapati0509/leetcode/tree/master/2235-add-two-integers) |
@@ -25,6 +26,7 @@
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/yashhprajapati0509/leetcode/tree/master/0877-stone-game) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/yashhprajapati0509/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Dynamic Programming
 |  |
 | ------- |
